@@ -26,7 +26,7 @@
 
 - 🌐 Full-stack developer focused on the MERN stack.
 - 🎮 Interested in game development with Unity and C#.
-- 🔎 Exploring search engine development.
+- 🔎 Exploring AI / ML.
 - 🗄️ Working with SQL and NoSQL databases.
 - 🚀 Building projects to improve my development skills.
 
