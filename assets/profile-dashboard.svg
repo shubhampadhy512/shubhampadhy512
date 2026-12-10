@@ -55,8 +55,8 @@
 <text x="470" y="166" class="t mut">role      </text><text x="580" y="166" class="t txt">Full-Stack Developer</text>
 <text x="470" y="192" class="t mut">stack     </text><text x="580" y="192" class="t txt">MongoDB · Express · React · Node.js</text>
 <text x="470" y="218" class="t mut">games     </text><text x="580" y="218" class="t txt">Unity · C#</text>
-<text x="470" y="244" class="t mut">data      </text><text x="580" y="244" class="t txt">MySQL · MongoDB</text>
-<text x="470" y="270" class="t mut">exploring </text><text x="580" y="270" class="t txt">Search engine development</text>
+<text x="470" y="244" class="t mut">data      </text><text x="580" y="244" class="t txt">MySQL · MongoDB · Redis </text>
+<text x="470" y="270" class="t mut">exploring </text><text x="580" y="270" class="t txt">AI/ML</text>
 <text x="470" y="296" class="t mut">solving   </text><text x="580" y="296" class="t txt">Problem solving with Java</text>
 <g transform="translate(0,-12)"><text x="470" y="336" class="cy h">FOCUS.AREAS</text>
 <line x1="580" y1="332" x2="1062" y2="332" stroke="#141C30"/>
