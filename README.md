@@ -40,7 +40,7 @@
   <tr>
     <td align="center" width="50%">
       <h3>💻 Programming Languages</h3>
-      <img src="https://skillicons.dev/icons?i=c,cs,java,js,html,css" alt="Programming Languages"/>
+      <img src="https://skillicons.dev/icons?i=c,cs,java,js,py,html,css&perline=3" alt="Programming Languages"/>
     </td>
     <td align="center" width="50%">
       <h3>⚛️ Frontend Frameworks & Libraries</h3>
@@ -52,9 +52,10 @@
   <tr>
     <td align="center" width="50%">
       <h3>⚙️ Backend & Authentication</h3>
-      <img src="https://skillicons.dev/icons?i=nodejs,express," alt="Backend Technologies"/>
+      <img src="https://skillicons.dev/icons?i=nodejs,express" alt="Backend Technologies"/>
       <br/><br/>
       <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
+      <img src="https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white" alt="Cloudinary"/>
     </td>
     <td align="center" width="50%">
       <h3>🗄️ Databases</h3>
@@ -73,6 +74,13 @@
       <img src="https://skillicons.dev/icons?i=git,github,postman,canva" alt="Development Tools"/>
       <br/><br/>
       <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white" alt="Portfolio"/>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">
+      <h3>📊 Data Libraries</h3>
+      <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+      <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
     </td>
   </tr>
 </table>
