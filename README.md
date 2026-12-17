@@ -40,7 +40,7 @@
   <tr>
     <td align="center" width="50%">
       <h3>💻 Programming Languages</h3>
-      <img src="https://skillicons.dev/icons?i=c,cs,java,js,py,html,css&perline=3" alt="Programming Languages"/>
+      <img src="https://skillicons.dev/icons?i=c,cs,java,js,py,html,css&perline=4" alt="Programming Languages"/>
     </td>
     <td align="center" width="50%">
       <h3>⚛️ Frontend Frameworks & Libraries</h3>
